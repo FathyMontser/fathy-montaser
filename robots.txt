@@ -1,0 +1,41 @@
+# ملف توجيه عناكب البحث والذكاء الاصطناعي - الموقع الرسمي للمهندس فتحي منتصر
+# Domain: https://verifywith.me/
+
+User-agent: *
+Allow: /
+Allow: /llms.txt
+
+# عناكب محركات البحث الرئيسية
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# عناكب الذكاء الاصطناعي ومحركات الإجابة (GEO / AIO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# رابط خريطة الموقع الرسمية
+Sitemap: https://verifywith.me/sitemap.xml
